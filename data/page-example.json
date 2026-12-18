@@ -1,0 +1,42 @@
+{
+  "_instructions": "SAMPLE DATA — every value in this file is fictional and exists only to show the shape of a filled-in record. Replace all of it with real facts before doing any work. Never present these names, URLs, prices, or proof points as real, and never copy them into a client deliverable. The real template is data/page.json; fill that from the live page, the business owner, or a named source you checked. Empty in the real file means ask, never invent.",
+  "business_name": "Example Glow Med Spa",
+  "website_url": "https://example.com",
+  "page_url": "https://example.com/services/example-laser-treatment",
+  "page_type": "service page (sample)",
+  "primary_keyword_cluster": "example laser treatment in Example City (sample cluster name)",
+  "search_intent": "transactional — visitor wants to book the sample treatment (sample)",
+  "target_audience": "adults in the sample service area researching the sample treatment (sample)",
+  "location_if_local": "Example City, EX (sample)",
+  "author_name": "Jane Example, RN (sample author)",
+  "author_credentials": "Sample credential text — replace with the real author's real, verifiable credentials",
+  "title_tag": "Example Laser Treatment in Example City | Example Glow Med Spa (sample title)",
+  "meta_description": "Sample meta description. Replace with a real description written from the real page's real facts.",
+  "h1": "Example Laser Treatment (sample heading)",
+  "main_entities": [
+    "Example Glow Med Spa (sample)",
+    "example laser treatment (sample)",
+    "Example City (sample)"
+  ],
+  "services_or_products": [
+    "Example service one (sample)",
+    "Example service two (sample)"
+  ],
+  "prices_if_real": [
+    "SAMPLE ONLY — no real price; in the real file, list a price only if it is real, current, and confirmed by the business"
+  ],
+  "proof_points": [
+    "SAMPLE ONLY — in the real file, list only proof the business can actually show, with permission where needed"
+  ],
+  "internal_links_in": [
+    "https://example.com/services (sample linking page)"
+  ],
+  "internal_links_out": [
+    "https://example.com/contact (sample linked page)"
+  ],
+  "schema_types_present": [
+    "LocalBusiness (sample — record only types actually found on the real page)"
+  ],
+  "gsc_property": "sc-domain:example.com (sample property name)",
+  "notes": "SAMPLE DATA. In the real file, record where each fact came from and the date it was checked, plus anything still unconfirmed and who can confirm it."
+}
